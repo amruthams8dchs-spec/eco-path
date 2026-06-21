@@ -1,0 +1,1 @@
+Command to get the website is: npm run dev
